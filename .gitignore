@@ -1,0 +1,58 @@
+# Artificial Regime Resistance Program - Git Ignore
+
+# Environment and API Keys
+.env
+.env.local
+*.key
+
+# Program State (contains run history)
+.resistance_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Optional: Uncomment if you want to keep generated markdown files private
+# EVENTS.md
+# POSSIBILITIES.md
+# ADVICE.md
+
+# Backup files
+*.bak
+*.backup

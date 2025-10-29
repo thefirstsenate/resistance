@@ -1,0 +1,12 @@
+# Artificial Regime Resistance Program - Dependencies
+
+# Anthropic Claude API client
+anthropic>=0.39.0
+
+# Standard library dependencies (included in Python 3.8+)
+# - os
+# - sys
+# - json
+# - datetime
+# - pathlib
+# - typing
